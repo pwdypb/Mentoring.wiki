@@ -29,4 +29,10 @@ Possible features:
 * Integration with Google Maps
 
 ### Business- & profession-related social site
-Codename: _N/A_
+Codename: _LinkedOut_, _LingedIn_
+
+Possible features:
+* Ability to search for open job positions ("suitable for me" option?)
+* Create own profile / CV, maybe generate fancy PDF from it
+* Rate companies / jobs
+* Connections, IM
