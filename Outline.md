@@ -38,3 +38,6 @@ Different kind of services could be associated with waypoints and trips:
 - the trek as a whole (or at least part of it) could be organised by a travelling agency
 
 Linkage between inner entities and provided services could be introduced after the traveller created the trek, or one could be created from a recommendation.
+
+---
+Sketch for entities involved [here](https://drive.google.com/file/d/0B4MG-S1XwtA1ZGEwQklPV1BxQUU).
