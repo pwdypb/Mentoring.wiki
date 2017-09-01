@@ -1,5 +1,3 @@
-## First approach
-
 - associate aspects with microservices
 - make use of two microservices in 1st round
 
